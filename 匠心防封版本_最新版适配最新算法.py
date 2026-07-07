@@ -12,7 +12,7 @@ from cryptography.hazmat.primitives import hashes
 # 示例搜索复制这个整个链接参数 https://api.quwayouxuan.com/consumer/consumer/checkOpenid.do?
 # openid =miniOpenId
 # unionid =unionid
-# 欢迎进群交流：978659787，1016916079（群更新比较快）
+# 欢迎进群交流：978659787，1016916079
 def _0xdeb(s):
     return base64.b64decode(s).decode('utf-8')
 
@@ -60,7 +60,7 @@ class _0x3b8a:
 
     def _0x3a4c(self, token):
         try:
-            print(_0xdeb("ICBbK10g8J+UkCDmraPlnKjlkK/liqggRUNESCDlrpXp钥5Y2PllYblr7XpYvpmLLlsIHmj6HmiYsuLi4="))
+            print(_0xdeb("ICBbK10g8J+UkiDmraPlnKjlkK/liqggRUNESCDlr4bpkqXljY/llYblronlhajpmLLlsIHmj6HmiYsuLi4="))
             _0x99e1 = ec.generate_private_key(ec.SECP256R1())
             _0x88f2 = _0x99e1.public_key()
             _0x1c7a = _0x88f2.public_bytes(
@@ -231,7 +231,7 @@ class _0x9f1a(_0x3b8a):
             return f"⚠️ {acc_name}: 运行异常"
 
 def main():
-    _h = "┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\n┃  匠 心 忠 华 助 手 (v9.0 大飞版) ┃\n┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛"
+    _h = "┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓\n┃  匠 心 忠 华 助 手 (v9.0 国密安全防刷版) ┃\n┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛"
     print(_h)
     _d = os.environ.get("QWYX_DATA", "")
     if not _d:
