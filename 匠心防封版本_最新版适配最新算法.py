@@ -6,13 +6,11 @@ from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from cryptography.hazmat.primitives import hashes
 #================= 环境变量说明 =================
 # 变量名 QWYX_DATA，请在环境变量中配置：
-# 格式: miniOpenId#unionId
-# 多账号，把多个账号用 & 符号连起来：账号1的miniOpenId#账号1的unionId & 账号2的miniOpenId#账号2的unionId
+# 格式: 抓包获取的X-Token值#账号备注名
+# 多账号，把多个账号用 & 符号连起来：账号1的X-Token#大飞 & 账号2的X-Token#二飞
 # 抓取域名为 https://api.quwayouxuan.com
-# 示例搜索复制这个整个链接参数 https://api.quwayouxuan.com/consumer/consumer/checkOpenid.do?
-# openid =miniOpenId
-# unionid =unionid
-# 欢迎进群交流：978659787，1016916079
+# 抓包方法：在任意对 api.quwayouxuan.com 域名的请求中，在 Headers (请求头) 复制 X-Token 字段对应的值。
+#=============================================
 def _0xdeb(s):
     return base64.b64decode(s).decode('utf-8')
 
